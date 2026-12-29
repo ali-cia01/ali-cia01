@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,50:C850C0,100:FFCC70&height=200&section=header&text=SAP%20ABAP%20Developer&fontSize=50&fontColor=ffffff&animation=fadeIn" alt="SAP ABAP Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,50:C850C0,100:FFCC70&height=200&section=header&text=Alicia%27s%20Projects&fontSize=50&fontColor=ffffff&animation=fadeIn" alt="Alicia's Projects" />
 </div>
 
 # 👋 Hello, I'm Alicia!
 
-I'm an SAP ABAP developer focused on Materials Management (MM). I build reports that bring purchase orders, goods receipts, and invoices together on one screen. I also work with SAPUI5 and have a background in data analysis with Python.
+I've worked on SAP projects, including ABAP reports for Materials Management (MM) and a SAPUI5 web app, as well as healthcare data projects in Python.
 
 ## 💼 Projects
 
@@ -28,6 +28,10 @@ I'm an SAP ABAP developer focused on Materials Management (MM). I build reports 
 **[World Mental Health Analysis](https://github.com/ali-cia01/world-mental-health-analysis)** · Python
 - Analyzed global mental health trends from 1990 to 2019 using prevalence and DALY data
 - Examined correlations between disorders and projected trends with linear regression
+
+**[Atrial Fibrillation Prediction](https://github.com/ali-cia01/HuBERT-ECG-based-AFib-Prediction)** · Python
+- A project that predicts one-year atrial fibrillation risk from normal sinus rhythm ECGs with a fine-tuned HuBERT-ECG model
+- My part: cohort construction and data processing
 
 ## 🛠️ Skills
 
