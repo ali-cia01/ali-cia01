@@ -19,7 +19,7 @@ I've worked on SAP projects, including ABAP reports for Materials Management (MM
 - Tracks purchasing from order to invoice in three layouts: by purchase order, by goods receipt date, and incomplete items
 - Includes subtotals, grand totals, and double-click navigation to the purchase order (ME23N)
 
-**UI5 Travel Currency Map** · SAPUI5, JavaScript · Team project
+**[UI5 Travel Currency Map](https://github.com/ali-cia01/UI5-travel-currency-map)** · SAPUI5, JavaScript · Team project
 - An interactive world map that opens a travel page for each of six countries
 - Combines live exchange rates with Big Mac prices, signature dishes, and booking links
 
